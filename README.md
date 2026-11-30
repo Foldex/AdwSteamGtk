@@ -4,7 +4,13 @@ A simple GTK wrapper that installs and updates the [Adwaita for Steam](https://g
 
 <p align="center"><img src="img/screen.png?raw=true" /></p>
 
-## Installation
+## Installation 
+
+<p align="center">
+
+<a href="https://repology.org/project/adwsteamgtk/versions">
+    <img src="https://repology.org/badge/vertical-allrepos/adwsteamgtk.svg" alt="Packaging status" align="center">
+</a>
 
 Available on Flathub
 
@@ -19,6 +25,8 @@ Arch AUR Build (Unofficial)
 <a href="https://aur.archlinux.org/packages/adwsteamgtk">
     <img width="200" alt="Unofficial AUR build" src="https://img.shields.io/aur/version/adwsteamgtk?style=for-the-badge">
 </a>
+
+</p>
 
 ## Skin Install
 
