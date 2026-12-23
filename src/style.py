@@ -30,7 +30,7 @@ def get_color_themes():
     if install.zip_not_extracted():
         (ret, msg) = update.post_download()
         if not ret:
-            return (ret, msg)
+            return (fallback, msg)
 
     theme_dir = Path(paths.THEMES_DIR)
     theme_ext = "css"
